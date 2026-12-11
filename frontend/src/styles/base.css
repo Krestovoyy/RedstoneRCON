@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* =========================================================
+ * Базовый CSS: дизайн-токены (переменные) и общие правила
+ * ========================================================= */
+:root {
+  --bg-canvas: #0d0f14;
+  --bg-surface: #151922;
+  --bg-elevated: #1c222e;
+  --border-subtle: #272f40;
+
+  --text-primary: #eef2f7;
+  --text-muted: #93a0b8;
+
+  --accent-redstone: #e53935;
+  --accent-redstone-hover: #f44336;
+  --accent-emerald: #22c55e;
+  --accent-amber: #f59e0b;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Аккуратный скроллбар для консоли и списков */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a455e;
+}
