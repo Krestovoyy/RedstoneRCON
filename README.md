@@ -1,1 +1,1 @@
-# rcon-panel-for-minecraft
+# RedstoneRCON
